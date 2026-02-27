@@ -27,8 +27,6 @@ Phaos Pro is distributed as **Shareware**.
 * **5-Day Full Access Trial:** Experience every single feature with no limitations for 5 days.
 * **Pro License:** After the trial period, a small one-time fee is required to continue using the software and support future development.
 
-[👉 Download Phaos Pro Trial from Unboxer.gr](https://www.unboxer.gr/phaos-pro-trial/)
-
 ---
 
 ## 🛠 How to Use

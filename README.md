@@ -40,8 +40,4 @@ Phaos Pro is distributed as **Shareware**.
 ## 🛡️ Support the Developer
 As an independent developer, I created Phaos Pro to solve real-world productivity issues. By purchasing a license, you are directly supporting the maintenance and creation of high-quality, specialized tools. 
 
-**Links:**
-* **Official Website:** [Unboxer.gr](https://www.unboxer.gr/phaos-pro-trial/)
-* **Contact:** Reach out via the website for support or feature requests.
-
 *Note: Since this is an independently developed executable, Windows SmartScreen may show a warning. Click "More Info" -> "Run Anyway" to proceed.*

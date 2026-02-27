@@ -30,7 +30,7 @@ Phaos Pro is distributed as **Shareware**.
 ---
 
 ## 🛠 How to Use
-1. **Download & Run:** Launch the `phaos_pro.exe` (No installation required).
+1. **Download & Run:** Launch the `phaos_pro.exe. Follow steps for installation.
 2. **Drag & Drop:** Drop your PDF files or image folders into the app.
 3. **Configure:** Set your desired format (WebP/PNG) and filters.
 4. **Process:** Click Start and watch Phaos Pro do the heavy lifting.
@@ -39,5 +39,6 @@ Phaos Pro is distributed as **Shareware**.
 
 ## 🛡️ Support the Developer
 As an independent developer, I created Phaos Pro to solve real-world productivity issues. By purchasing a license, you are directly supporting the maintenance and creation of high-quality, specialized tools. 
+
 
 *Note: Since this is an independently developed executable, Windows SmartScreen may show a warning. Click "More Info" -> "Run Anyway" to proceed.*
